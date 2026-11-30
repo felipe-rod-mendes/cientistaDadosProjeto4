@@ -1,6 +1,3 @@
-# cientistaDadosProjeto4
-Projeto criado na formação de cientista de dados da EBAC
-
 # 💳 Projeto de Credit Score: Engenharia de Recursos e Pré-processamento
 
 Este repositório contém a primeira etapa de desenvolvimento de um modelo preditivo de **Credit Score** (Pontuação de Crédito), focada inteiramente em **Análise Exploratória de Dados (EDA)**, **Tratamento de Dados Ausentes**, **Codificação de Variáveis Categóricas** e **Balanceamento de Classes** com o algoritmo SMOTE.
